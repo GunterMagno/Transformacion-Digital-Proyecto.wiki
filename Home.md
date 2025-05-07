@@ -41,7 +41,7 @@ priority = (8 × 10) - 5 = 75
 
 **1. Clone repository:**
 ```bash
-git clone https://github.com/your-username/task-manager.git
+git clone https://github.com/your-username/Transformacion-Digital-Proyecto.git
 cd task-manager
 ```
 
@@ -57,27 +57,6 @@ source venv/bin/activate
 **3. Install dependencies:**
 ```bash
 pip install -r requirements.txt
-```
-
-## 📂 Project Structure
-```
-/task-manager
-│
-├── main.py                 # Main entry point
-├── database.py             # Database management
-│   ├── create_tables()
-│   ├── add_task()
-│   └── calculate_priority()
-│
-├── gui/                    # Graphical interface
-│   ├── main_window.py
-│   └── components/
-│       ├── tasks_table.py
-│       └── form.py
-│
-└── tests/                  # Unit tests
-    ├── test_priority.py
-    └── test_db.py
 ```
 
 ## 🔄 Data Flow
@@ -102,4 +81,4 @@ To report issues:
 - Comments in Spanish/English depending on audience
 
 ## 📜 License
-This project uses [MIT License](LICENSE).
+This project uses [MIT License](https://github.com/GunterMagno/Transformacion-Digital-Proyecto/blob/main/LICENSE).
